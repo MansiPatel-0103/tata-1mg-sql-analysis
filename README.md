@@ -75,13 +75,3 @@ erDiagram
 | `sql/01_data_checks.sql` | 6 checks that the data can be trusted |
 | `sql/02_business_questions.sql` | Q1 to Q8: main business questions |
 | `sql/03_extra_questions.sql` | Q9 to Q16: extra questions |
-
-## How to run it
-
-1. Install MySQL 8.0 and MySQL Workbench.
-2. Open `data/tata1mg_db.sql` and run it.
-3. Open the files in `sql/` in order and run them.
-
-## Credits
-
-The dataset and questions Q1 to Q13 come from the Tata 1mg SQL project by Ayushi Jain (WsCube Tech live session). The data checks, Q14 to Q16, findings and recommendations were added for this project.
